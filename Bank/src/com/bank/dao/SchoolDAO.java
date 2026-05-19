@@ -1,0 +1,15 @@
+package com.bank.dao;
+
+public class SchoolDAO {
+		
+	boolean addSchool(String name, String address) {
+		// Code to add school to database
+		return true; // Return true if successful
+	}
+	
+	boolean updateSchool(int id, String name, String address) {
+		// Code to update school in database
+		return true; // Return true if successful
+	}
+
+}
