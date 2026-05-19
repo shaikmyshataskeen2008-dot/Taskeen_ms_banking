@@ -11,5 +11,10 @@ public class SchoolDAO {
 		// Code to update school in database
 		return true; // Return true if successful
 	}
+	
+	boolean deleteSchool(int id) {
+		// Code to delete school from database
+		return true; // Return true if successful
+	}
 
 }
