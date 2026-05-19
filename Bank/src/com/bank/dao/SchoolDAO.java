@@ -21,5 +21,10 @@ public class SchoolDAO {
 		// Code to retrieve school from database
 		return true; // Return true if successful
 	}
+	
+	boolean getAllSchools() {
+		// Code to retrieve all schools from database
+		return true; // Return true if successful
+	}
 
 }
